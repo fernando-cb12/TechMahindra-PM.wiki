@@ -2,8 +2,16 @@
 ### Team - SDD(Spec-Driven Development)
 #### Objective
 To design and implement a centralized Project Management Platform that streamlines project planning, execution, monitoring, and reporting across TechMahindra teams.
+
+#### Problem
+Each team selects and uses its own project management tool based on the team leader’s preference. This decentralized approach results in inconsistent processes, fragmented reporting structures, and limited visibility across teams.
+
+#### Solution
+The proposed solution is the implementation of a centralized Project Management Platform that standardizes workflows and documentation across all teams. The platform will unify reporting structures, provide shared dashboards, and enforce consistent governance mechanisms. It will enable structured tracking of milestones, risks, deliverables, and key performance indicators.
+
 #### Contributors
 - Fernando Camou Bejarano A01255376
 - Antonio Jesus Calderon Burgos A01255264 
 - Luis Carlos Mares Rivera A01255399  
 - Marco Antonio Ibarra Yedra A01253370
+
