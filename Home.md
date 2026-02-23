@@ -15,3 +15,5 @@ The proposed solution is the implementation of a centralized Project Management 
 - Luis Carlos Mares Rivera A01255399  
 - Marco Antonio Ibarra Yedra A01253370
 
+#### Docs
+- [Requirements](https://docs.google.com/document/d/1ulmUA20Ux9fJdohLEl2JVlA_jkLrJJMk/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
