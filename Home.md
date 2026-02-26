@@ -17,4 +17,6 @@ The proposed solution is the implementation of a centralized Project Management 
 
 #### Docs
 - [Requirements](https://docs.google.com/document/d/1ulmUA20Ux9fJdohLEl2JVlA_jkLrJJMk/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
-- [Requirements](https://docs.google.com/document/d/1_LS5Xx2inJKd15glYS6aey--695YJBFrSXsealZQN-s/edit?usp=sharing)
+- [Test Plan](https://docs.google.com/document/d/1_LS5Xx2inJKd15glYS6aey--695YJBFrSXsealZQN-s/edit?usp=sharing)
+- [SRS](https://docs.google.com/document/d/1DzWsiDXT5kgmTURwIkdNW32F08tzg9aE/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
+- [Administration](https://docs.google.com/document/d/1-wLFGJ7t-zyoyCnky55Shs05L9tCMg63FhNWc6zcbJc/edit?usp=sharing)
