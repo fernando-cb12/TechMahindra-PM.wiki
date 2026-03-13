@@ -9,6 +9,10 @@ Each team selects and uses its own project management tool based on the team lea
 #### Solution
 The proposed solution is the implementation of a centralized Project Management Platform that standardizes workflows and documentation across all teams. The platform will unify reporting structures, provide shared dashboards, and enforce consistent governance mechanisms. It will enable structured tracking of milestones, risks, deliverables, and key performance indicators.
 
+#### Architecture
+<img width="886" height="732" alt="image" src="https://github.com/user-attachments/assets/b536ca8e-7fa7-468e-84fe-935e0963069d" />
+
+
 #### Contributors
 - Fernando Camou Bejarano A01255376
 - Antonio Jesus Calderon Burgos A01255264 
