@@ -25,4 +25,8 @@ The proposed solution is the implementation of a centralized Project Management 
 - [SRS](https://docs.google.com/document/d/1DzWsiDXT5kgmTURwIkdNW32F08tzg9aE/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
 - [Administration](https://docs.google.com/document/d/1-wLFGJ7t-zyoyCnky55Shs05L9tCMg63FhNWc6zcbJc/edit?usp=sharing)
 - [Blackbox Tests](https://docs.google.com/spreadsheets/d/1Ja9k-6PudxIRnl_kYJMhPL4P3nAHH7S1/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
+- [SDD](https://docs.google.com/document/d/1F7Pf_YmcD3NX5DPoFWOOEbpl0czcvSGQ/edit?usp=sharing&ouid=115426434781621639295&rtpof=true&sd=true)
+- [Diseño de pruebas](https://docs.google.com/document/d/1MO64YwoqimQJ_wVCx5iRTrYotDJbUbjXOJ_GTU-nZDw/edit?usp=sharing)
+- [Bitácora de ejecución de pruebas](https://docs.google.com/document/d/18hUvXp7lDqVt1Jryb2uIQ62ee9HWPreg77iXn-8ttU4/edit?usp=sharing)
+- [Reporte de Base de Datos](https://docs.google.com/document/d/1clPpSQkb74HaZYUpIDh_xtT9KMIai1Fm8DbYY8HImxg/edit?usp=sharing)
 - [Project Plan](https://docs.google.com/document/d/1Plp0iSMZg5IBaRpG8O0GUZ6Jeg8qD_f8HFUc7ex0n-k/edit?usp=sharing)
