@@ -25,3 +25,4 @@ The proposed solution is the implementation of a centralized Project Management 
 - [SRS](https://docs.google.com/document/d/1DzWsiDXT5kgmTURwIkdNW32F08tzg9aE/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
 - [Administration](https://docs.google.com/document/d/1-wLFGJ7t-zyoyCnky55Shs05L9tCMg63FhNWc6zcbJc/edit?usp=sharing)
 - [Blackbox Tests](https://docs.google.com/spreadsheets/d/1Ja9k-6PudxIRnl_kYJMhPL4P3nAHH7S1/edit?usp=sharing&ouid=113674729899824902496&rtpof=true&sd=true)
+- [Project Plan](https://docs.google.com/document/d/1Plp0iSMZg5IBaRpG8O0GUZ6Jeg8qD_f8HFUc7ex0n-k/edit?usp=sharing)
